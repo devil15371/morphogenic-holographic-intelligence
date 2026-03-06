@@ -1,0 +1,45 @@
+# Environment
+.env
+*.env
+
+# Brain saves (large binary files — user-specific)
+mhi_save.npz
+mhi_save.json
+mhi_profile.json
+
+# Benchmark outputs (regenerate with benchmark.py)
+mhi_scaling_*.json
+mhi_scaling_*.png
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Misc
+*.log
+*.tmp
